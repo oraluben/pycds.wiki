@@ -1,4 +1,7 @@
 - [Home](https://github.com/oraluben/pycds/wiki)
+- [Usage](https://github.com/oraluben/pycds/wiki/Usage)
+   - [Basic](https://github.com/oraluben/pycds/wiki/Usage#basic-usage)
+   - Advanced
 - Dev Guide
    - Build & Test
    - Commit & PR
