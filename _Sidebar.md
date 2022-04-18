@@ -1,10 +1,13 @@
 - [Home](https://github.com/oraluben/pycds/wiki)
-- [Usage](https://github.com/oraluben/pycds/wiki/Usage)
-   - [Basic](https://github.com/oraluben/pycds/wiki/Usage#basic-usage)
-   - Advanced
-- Dev Guide
-   - Build & Test
-   - Commit & PR
-- How this works
-   - Design
-   - Implementation
+- Performance benifits
+- User Guide
+   - [Usage](https://github.com/oraluben/pycds/wiki/Usage)
+      - [Basic Usage](https://github.com/oraluben/pycds/wiki/Usage#basic-usage)
+      - Advanced
+   - Limitations
+- Developer Guide
+   - [Design & Implementation](https://github.com/oraluben/pycds/wiki/Principle)
+   - [Build & Test](https://github.com/oraluben/pycds/wiki/Develop)
+   - [Commit & PR](https://github.com/oraluben/pycds/wiki/Guide)
+- Glossary
+- FAQ
