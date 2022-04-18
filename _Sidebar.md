@@ -8,6 +8,6 @@
 - Developer Guide
    - [Design & Implementation](https://github.com/oraluben/pycds/wiki/Principle)
    - [Build & Test](https://github.com/oraluben/pycds/wiki/Develop)
-   - [Commit & PR](https://github.com/oraluben/pycds/wiki/Guide)
+   - [Commit & PR](https://github.com/oraluben/pycds/wiki/Contribute)
 - Glossary
 - FAQ
