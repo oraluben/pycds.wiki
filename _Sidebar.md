@@ -3,7 +3,7 @@
 - User Guide
    - [Usage](https://github.com/oraluben/pycds/wiki/Usage)
       - [Basic Usage](https://github.com/oraluben/pycds/wiki/Usage#basic-usage)
-      - Advanced
+      - [Advanced Usage](https://github.com/oraluben/pycds/wiki/Usage#advenced-usage)
    - Limitations
 - Developer Guide
    - [Design & Implementation](https://github.com/oraluben/pycds/wiki/Principle)

@@ -72,6 +72,32 @@ e.g.
 * `PYCDSMODE=SHARE PYCDSARCHIVE=pkg.img python -m http.server`
 * `PYCDSMODE=SHARE PYCDSARCHIVE=pkg.img python script.py`
 
-<!-- # Advenced Usage -->
+# Advenced Usage
 
-<!-- manually move_in etc. -->
+If user would like to use the underlying heap archive directly,
+rather than automatically sharing the code objects of packages,
+please specify `PYCDSMODE=MANUALLY` and use the following APIs:
+
+`_cds._create_archige(archive: str)`:
+Create an archive for writing,
+this cannot be called multiple times.
+
+`_cds._move_in(o: object)`:
+After an archive has been created by the current python instance,
+copy a python object to the archive.
+Supported types: `None`, `bool`, `int`, `float`, `complex`, `str`, `bytes`, `tuple`, `frozenset` (will be converted to tuple).
+
+`_cds._load_archive(archive: str)`:
+Load an archive for reading.
+
+`_cds._get_obj()`:
+Get the archived object.
+
+e.g.
+```
+export PYCDSMODE=MANUALLY
+python -c 'import _cds; _cds._create_archive("test.img");  _cds._move_in(())'
+python -c 'import _cds; _cds._load_archive("test.img");  print(_cds._get_obj())'  # print: ()
+
+python -c 'import _cds; _cds._create_archive("test.img");  _cds._move_in({})'  # _cds.CDSException: Trying to move in a dict object
+```
