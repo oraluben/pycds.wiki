@@ -1,5 +1,5 @@
 - [Home](https://github.com/alibaba/code-data-share-for-python/wiki)
-- Performance benifits
+- [Performance](https://github.com/alibaba/code-data-share-for-python/wiki/Performance)
 - User Guide
    - [Usage](https://github.com/alibaba/code-data-share-for-python/wiki/Usage)
       - [Basic Usage](https://github.com/alibaba/code-data-share-for-python/wiki/Usage#basic-usage)
